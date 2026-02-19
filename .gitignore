@@ -1,0 +1,13 @@
+# Віртуальне середовище
+venv/
+.env/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Файли середовища
+.env
